@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plombot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+        <div class="logo-placeholder" style="width: 85px; height: 85px; background: #fff; border-radius: 12px; display: flex; align-items: center; justify-content: center; border: 2px solid #e9ecef;">
+          <img src="Logo2.png" alt="Logo de l'entreprise" style="width: 80px; height: 80px; object-fit: contain; border-radius: 10px;">
+        </div>
+        <h1 style="margin-bottom: 0;">Plombot</h1>
+      </div>
+    </div>
+    <!-- Suggestions placées juste ici -->
+    <div id="suggestions" class="suggestions"></div>
+    <!-- L'espace de chat vient juste après -->
+    <div class="chat-area" id="chat-area">
+      <div class="welcome-message">
+        <h2>Bienvenue !</h2>
+        <p>Je suis votre assistant virtuel. Posez-moi vos questions sur la plomberie.</p>
+      </div>
+    </div>
+    <form id="user-form" autocomplete="off">
+      <input id="user-input" type="text" placeholder="Posez votre question..." autocomplete="off">
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
